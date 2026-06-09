@@ -37,6 +37,9 @@ jobs:
     needs: test-and-build
     runs-on: ubuntu-latest
     if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      packages: write
     steps:
     - name: Checkout Repository
       uses: actions/checkout@v3
